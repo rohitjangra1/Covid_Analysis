@@ -1,0 +1,7 @@
+country,date,new_cases,new_deaths
+India,2020-01-01,100,5
+India,2020-01-02,120,7
+USA,2020-01-01,200,10
+USA,2020-01-02,250,12
+Brazil,2020-01-01,150,8
+Brazil,2020-01-02,180,9
